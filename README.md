@@ -15,7 +15,7 @@
 ## Outlook
 - Learn security.
 - Atomic habit. 
-- Room toxic cleaning.  
+- Room toxicity cleaning.  
 
 ## My devices setup. 
 - Phone : OS is android. 
