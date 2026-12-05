@@ -10,9 +10,7 @@
 - LPIC mock exam.
 - Nutrition, medicine and psychology.
 - Way to be tranquilize state.
-- Full stack memory by C
-
-## Outlook
+- Full stack memory by C and C++
 - Learn security.
 - Atomic habit. 
 - Room toxicity cleaning.  
