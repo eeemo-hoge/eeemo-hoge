@@ -5,9 +5,7 @@
 - I follow MIT or GNU.
 
 ## I currently working on.
-- Learn Linux.
-- Bash or etc.　
-- Pure C and C++
+- Bash, C and C++
 
 ## My devices setup. 
 - Phone : OS is android. 
