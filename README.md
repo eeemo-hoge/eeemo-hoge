@@ -1,6 +1,6 @@
 
 #### About Me
-- I learning Linux and coding. 
+- 私は止まりたくない
 
 #### I currently working on.
 - Bash, C and C++
