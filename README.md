@@ -13,4 +13,7 @@
 - laptop : dell
 
 ## Phylosophy
-- Software that respects privacy, free and no ads. 
+- Software that respects privacy, free and no ads.
+  
+### Ego
+- Whether I can be convinced or not. Do not matter income etc.
