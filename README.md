@@ -1,6 +1,6 @@
 
 #### About Me
-私は止まりたくない __.
+私はただ進み続ける。
 
 #### I currently working on.
 - Bash, C and C++
