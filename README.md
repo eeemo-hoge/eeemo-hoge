@@ -12,10 +12,6 @@
 #### Phylosophy
 - Software that respects privacy, free, niche, light, fast and no ads.#
 
-#### progress 
-learn c++ day 10.
-learn bash day 1.
-
 #### todo
 ^ write text editor in c++.
 - Upload myself.
