@@ -20,5 +20,5 @@ learn bash day 1.
 ^ write text editor in c++.
 - Upload myself.
 - wifi reverse detect.
-- turn wolrd isns system to no ads, no algolitm and cui based wrttien by C or C++.
-- 
+- turn world whole SNS into no ads, no algolitm, cui based and not chosen buy chose by will that wrttien by C or C++.
+
