@@ -3,7 +3,7 @@
 - light weight
 - minimize hardware usage
 
-- bucket list
+### [bucket list for coding]
 [] write pure text editor
 [] write file manager
 [] youtube or other sns data scrape, and store on hdd server scripts by ruby.
@@ -12,10 +12,12 @@
 [] write tcp/ip
 [] write web browser
 [] install os into my zenfone4
-
+[] write VRChat enter leave system script
+[] write usb unlock scprits
+[] build light weight linux laptop
 
 ##### untill 60
-[] turn world sns into my preference media, which is cui based. 
+[] turn world sns into my cui based no ads media. 
 [] invent direct brain usb i/o system 
 
 #### life stuffs
