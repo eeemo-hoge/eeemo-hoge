@@ -1,0 +1,27 @@
+
+#### rules
+- light weight
+- minimize hardware usage
+
+- bucket list
+[] write pure text editor
+[] write file manager
+[] youtube or other sns data scrape, and store on hdd server scripts by ruby.
+[] turn my psych ward experience into a game .. i draw, modeling, coding.
+[] learn encrypt
+[] write tcp/ip
+[] write web browser
+[] install os into my zenfone4
+
+
+##### untill 60
+[] turn world sns into my preference media, which is cui based. 
+[] invent direct brain usb i/o system 
+
+#### life stuffs
+[] rooftop hacking.
+[] make my own wifi scan devices.
+[] move to north tiny apartment.
+[] meet hacker irl.
+
+
