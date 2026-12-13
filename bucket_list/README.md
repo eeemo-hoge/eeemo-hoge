@@ -4,26 +4,26 @@
 - minimize hardware usage
 
 ### [bucket list for coding]
-[] write pure text editor
-[] write file manager
-[] youtube or other sns data scrape, and store on hdd server scripts by ruby.
-[] turn my psych ward experience into a game .. i draw, modeling, coding.
-[] learn encrypt
-[] write tcp/ip
-[] write web browser
-[] install os into my zenfone4
-[] write VRChat enter leave system script
-[] write usb unlock scprits
-[] build light weight linux laptop
+- [] write pure text editor
+- [] write file manager
+- [] youtube or other sns data scrape, and store on hdd server scripts by ruby.
+- [] turn my psych ward experience into a game .. i draw, modeling, coding.
+- [] learn encrypt
+- [] write tcp/ip
+- [] write web browser
+- [] install os into my zenfone4
+- [] write VRChat enter leave system script
+- [] write usb unlock scprits
+- [] build light weight linux laptop
 
 ##### untill 60
-[] turn world sns into my cui based no ads media. 
-[] invent direct brain usb i/o system 
+- [] turn world sns into my cui based no ads media. 
+- [] invent direct brain usb i/o system 
 
 #### life stuffs
-[] rooftop hacking.
-[] make my own wifi scan devices.
-[] move to north tiny apartment.
+- [] rooftop hacking.
+- [] make my own wifi scan devices.
+- [] move to north tiny apartment.
 [] meet hacker irl.
 
 
