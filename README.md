@@ -11,10 +11,3 @@
 
 #### Phylosophy
 - Software that respects privacy, free, niche, light, fast and no ads.#
-
-#### todo
-^ write text editor in c++.
-- Upload myself.
-- wifi reverse detect.
-- turn world whole SNS into no ads, no algolitm, cui based and not chosen buy chose by will that wrttien by C or C++.
-
