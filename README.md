@@ -1,6 +1,4 @@
 
-#### About Me
-私はただ進み続ける。
 
 #### I currently working on.
 - Bash, C and C++
@@ -10,4 +8,4 @@
 - laptop : dell.
 
 #### Phylosophy
-- Software that respects privacy, free, niche, light, fast and no ads.#
+- Software that respects privacy, free, niche, light, fast and no ads.
