@@ -3,16 +3,20 @@
 - light weight
 - minimize hardware usage
 
-### [bucket list for coding]
+#### [bucket list for coding cpp]
 - [x] write (half) pure text editor
 - [] write file manager
+#### [bucket list for coding ruby]
 - [] youtube or other sns data scrape, and store on hdd server scripts by ruby.
+- [] write VRChat enter leave system script
+#### [bucket list for coding  c]
 - [] turn my psych ward experience into a game .. i draw, modeling, coding.
 - [] learn encrypt
 - [] write tcp/ip
 - [] write web browser
+
+#### [not coding]
 - [] install os into my zenfone4
-- [] write VRChat enter leave system script
 - [] write usb unlock scprits
 - [] build light weight linux laptop
 
@@ -24,6 +28,6 @@
 - [] rooftop hacking.
 - [] make my own wifi scan devices.
 - [] move to north tiny apartment.
-[] meet hacker irl.
+- [] meet hacker irl.
 
 
