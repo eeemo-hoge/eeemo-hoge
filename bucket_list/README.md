@@ -14,20 +14,24 @@
 - [] learn encrypt
 - [] write tcp/ip
 - [] write web browser
-
 #### [not coding]
 - [] install os into my zenfone4
 - [] write usb unlock scprits
 - [] build light weight linux laptop
-
-##### untill 60
+##### [untill 60]
 - [] turn world sns into my cui based no ads media. 
 - [] invent direct brain usb i/o system 
-
-#### life stuffs
+#### [life stuffs]
 - [] rooftop hacking.
 - [] make my own wifi scan devices.
 - [] move to north tiny apartment.
 - [] meet hacker irl.
-
-
+#### [bash]
+- [] master bash
+- [] get LPIC3
+- [] build server
+- [] use kali and operate defense, attack.
+- [] encrypt
+- [] write, build minimal usb data absurbing script.
+- [] write, data save script in usb.
+- [] wirte, crack data script in usb.
