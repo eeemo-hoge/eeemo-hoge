@@ -4,7 +4,7 @@
 - minimize hardware usage
 
 ### [bucket list for coding]
-- [] write pure text editor
+- [x] write (half) pure text editor
 - [] write file manager
 - [] youtube or other sns data scrape, and store on hdd server scripts by ruby.
 - [] turn my psych ward experience into a game .. i draw, modeling, coding.
