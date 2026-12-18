@@ -5,7 +5,7 @@
 
 #### [bucket list for coding cpp]
 - [x] write (half) pure text editor
-- [] write file manager
+- [x] write file manager
 #### [bucket list for coding ruby]
 - [] youtube or other sns data scrape, and store on hdd server scripts by ruby.
 - [] write VRChat enter leave system script
